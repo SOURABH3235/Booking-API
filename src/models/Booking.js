@@ -9,3 +9,4 @@ const bookingSchema = new mongoose.Schema({
 
 // A unique slot index is the final safeguard against 
 module.exports = mongoose.model('Booking', bookingSchema);
+
